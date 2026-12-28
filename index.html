@@ -341,8 +341,9 @@ a { -webkit-tap-highlight-color: transparent; }
 .ch-icon.ti { background: var(--icon-ti-bg); color: var(--icon-ti-fg); }
 .ch-icon.li { background: var(--accent-soft); color: var(--accent); }
 .ch-text { min-width: 0; }
-.ch-name { font-size: 14px; font-weight: 700; line-height: 1.3; }
+.ch-name { display: block; font-size: 14px; font-weight: 700; line-height: 1.3; }
 .ch-handle {
+  display: block;
   margin-top: 2px;
   font-size: 11.5px;
   color: var(--quiet);
@@ -350,6 +351,7 @@ a { -webkit-tap-highlight-color: transparent; }
   overflow: hidden;
   text-overflow: ellipsis;
 }
+.ch-text { display: block; }
 
 /* Footer */
 .footer { margin-top: 30px; }
