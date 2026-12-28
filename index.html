@@ -170,6 +170,16 @@ a { -webkit-tap-highlight-color: transparent; }
   color: var(--quiet);
 }
 
+/* Open pick grid */
+.pick-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+@media (min-width: 720px) {
+  .pick-grid { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+}
+
 /* Open pick card */
 .pick-card {
   display: block;
@@ -260,7 +270,7 @@ a { -webkit-tap-highlight-color: transparent; }
   gap: 12px;
 }
 @media (min-width: 720px) {
-  .upcoming-grid { grid-template-columns: repeat(3, 1fr); }
+  .upcoming-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
 }
 .up-card {
   background: var(--card);
@@ -875,23 +885,40 @@ a.menu-item:active { transform: scale(.99); }
     <section aria-labelledby="open-title" data-search-section>
       <div class="section-head">
         <h2 id="open-title">지금 열린 비교표</h2>
-        <span class="section-note">1건 운영 중</span>
+        <span class="section-note">2건 운영 중</span>
       </div>
-      <a class="pick-card" href="./mini-humidifier/" data-search-item data-kind="open" data-emoji="💧" data-sub="계절 가전 · 겨울 · 무선 미니 가습기 5종 스펙 비교" data-search="가습기 무선 미니 가습기 계절 가전 겨울 책상 사무실 오아 루메나 알리사 홈플래닛 풀라스 UV 살균 500ml 700ml 1만원대 가성비">
-        <div class="pick-top">
-          <span class="badge amber">OPEN · 오픈 준비 중</span>
-          <span class="pick-cat">계절 가전 · 겨울</span>
-        </div>
-        <h3>무선 미니 가습기 5종 비교 (2026)</h3>
-        <p class="pick-summary">책상 위 첫 가습기부터 700ml 사무실 대용량·UV 살균까지 — 스펙·가격·아쉬운 점을 한눈에 비교해요.</p>
-        <div class="pick-meta">
-          <div class="price-range">
-            <span class="label">가격대</span>
-            <strong>13,990원 ~ 44,890원</strong>
+      <div class="pick-grid">
+        <a class="pick-card" href="./mini-humidifier/" data-search-item data-kind="open" data-emoji="💧" data-sub="계절 가전 · 겨울 · 무선 미니 가습기 5종 스펙 비교" data-search="가습기 무선 미니 가습기 계절 가전 겨울 책상 사무실 오아 루메나 알리사 홈플래닛 풀라스 UV 살균 500ml 700ml 1만원대 가성비">
+          <div class="pick-top">
+            <span class="badge amber">OPEN · 오픈 준비 중</span>
+            <span class="pick-cat">계절 가전 · 겨울</span>
           </div>
-          <span class="cta">비교표 보러 가기 →</span>
-        </div>
-      </a>
+          <h3>무선 미니 가습기 5종 비교 (2026)</h3>
+          <p class="pick-summary">책상 위 첫 가습기부터 700ml 사무실 대용량·UV 살균까지 — 스펙·가격·아쉬운 점을 한눈에 비교해요.</p>
+          <div class="pick-meta">
+            <div class="price-range">
+              <span class="label">가격대</span>
+              <strong>13,990원 ~ 44,890원</strong>
+            </div>
+            <span class="cta">비교표 보러 가기 →</span>
+          </div>
+        </a>
+        <a class="pick-card" href="./winter-heating/" data-search-item data-kind="open" data-emoji="🔥" data-sub="계절 살림 · 겨울 · 겨울 난방비 절약템 5종 스펙 비교" data-search="난방 난방비 절약 전기요금 뽁뽁이 단열뽁뽁이 문풍지 우레탄 방한 커튼 누빔커튼 발난로 파티션 히터 온열매트 절전 멀티탭 대기전력 탐사 코멧 홈플래닛 써지오">
+          <div class="pick-top">
+            <span class="badge amber">OPEN · 오픈 준비 중</span>
+            <span class="pick-cat">계절 살림 · 겨울</span>
+          </div>
+          <h3>겨울 난방비 절약템 5종 비교 (2026)</h3>
+          <p class="pick-summary">창문 단열뽁뽁이부터 문풍지·방한 커튼·발난로·절전 멀티탭까지 — 5천 원대 소액템으로 시작하는 겨울 난방비 절약 비교표.</p>
+          <div class="pick-meta">
+            <div class="price-range">
+              <span class="label">가격대</span>
+              <strong>5,890원 ~ 약 33,000원</strong>
+            </div>
+            <span class="cta">비교표 보러 가기 →</span>
+          </div>
+        </a>
+      </div>
     </section>
 
     <section aria-labelledby="next-title" data-search-section>
@@ -900,12 +927,6 @@ a.menu-item:active { transform: scale(.99); }
         <span class="section-note">준비 중</span>
       </div>
       <div class="upcoming-grid">
-        <article class="up-card" aria-disabled="true" data-search-item data-kind="soon" data-emoji="🔥" data-sub="전기요금 아끼는 소형 난방·단열 아이템" data-search="난방 난방비 절약 전기요금 히터 단열 전기장판 보일러 겨울">
-          <span class="up-emoji" aria-hidden="true">🔥</span>
-          <h3>겨울 난방비 절약템</h3>
-          <p>전기요금 아끼는 소형 난방·단열 아이템을 비교할 예정이에요.</p>
-          <span class="soon">준비 중</span>
-        </article>
         <article class="up-card" aria-disabled="true" data-search-item data-kind="soon" data-emoji="🏠" data-sub="입주 전에 꼭 비교하는 첫 집 가전 리스트" data-search="입주 가전 신혼 첫집 이사 세탁기 냉장고 에어컨 TV 청소기 밥솥 인덕션">
           <span class="up-emoji" aria-hidden="true">🏠</span>
           <h3>신혼 첫집 입주 가전</h3>
@@ -1010,15 +1031,18 @@ a.menu-item:active { transform: scale(.99); }
         </span>
         <span class="menu-pill open">OPEN</span>
       </a>
+      <a class="menu-item feature" href="./winter-heating/">
+        <span class="menu-emoji" aria-hidden="true">🔥</span>
+        <span class="menu-text">
+          <span class="menu-name">겨울 난방비 절약템 5종 비교</span>
+          <span class="menu-desc">계절 살림 · 겨울 · 단열·문풍지·커튼·발난로·멀티탭</span>
+        </span>
+        <span class="menu-pill open">OPEN</span>
+      </a>
     </div>
 
     <div class="menu-group">
       <div class="menu-group-title">준비 중 코너</div>
-      <div class="menu-item muted" aria-disabled="true">
-        <span class="menu-emoji" aria-hidden="true">🔥</span>
-        <span class="menu-text"><span class="menu-name">겨울 난방비 절약템</span></span>
-        <span class="menu-pill soon">준비 중</span>
-      </div>
       <div class="menu-item muted" aria-disabled="true">
         <span class="menu-emoji" aria-hidden="true">🏠</span>
         <span class="menu-text"><span class="menu-name">신혼 첫집 입주 가전</span></span>
