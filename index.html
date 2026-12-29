@@ -857,7 +857,7 @@ a.menu-item:active { transform: scale(.99); }
       <span class="search-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
       </span>
-      <input class="search-input" id="siteSearch" type="search" placeholder="가습기, 난방, 입주 가전, 책상 꿀템 검색..." autocomplete="off" enterkeyhint="search"
+      <input class="search-input" id="siteSearch" type="search" placeholder="가습기, 난방, 전기요, 입주 가전 검색..." autocomplete="off" enterkeyhint="search"
         role="combobox" aria-label="야무진픽 검색" aria-expanded="false" aria-controls="searchPanel" aria-autocomplete="list">
       <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
     </div>
@@ -889,7 +889,7 @@ a.menu-item:active { transform: scale(.99); }
     <section aria-labelledby="open-title" data-search-section>
       <div class="section-head">
         <h2 id="open-title">지금 열린 비교표</h2>
-        <span class="section-note">2건 운영 중</span>
+        <span class="section-note">3건 운영 중</span>
       </div>
       <div class="pick-grid">
         <a class="pick-card" href="./mini-humidifier/" data-search-item data-kind="open" data-emoji="💧" data-sub="계절 가전 · 겨울 · 무선 미니 가습기 5종 스펙 비교" data-search="가습기 무선 미니 가습기 계절 가전 겨울 책상 사무실 오아 루메나 알리사 홈플래닛 풀라스 UV 살균 500ml 700ml 1만원대 가성비">
@@ -918,6 +918,21 @@ a.menu-item:active { transform: scale(.99); }
             <div class="price-range">
               <span class="label">가격대</span>
               <strong>5,890원 ~ 약 33,000원</strong>
+            </div>
+            <span class="cta">비교표 보러 가기 →</span>
+          </div>
+        </a>
+        <a class="pick-card" href="./electric-mat/" data-search-item data-kind="open" data-emoji="⚡" data-sub="계절 가전 · 겨울 · 전기요·탄소매트 5종 스펙 비교" data-search="전기요 탄소매트 카본매트 전기장판 한일의료기 일월 곰표한일 신일 EMF 워셔블 59W 150W 101W 90W 전기세 누진세 세탁기 자동꺼짐 15시간 27,900원 59,900원">
+          <div class="pick-top">
+            <span class="badge live">LIVE · 쿠팡 링크 연동</span>
+            <span class="pick-cat">계절 가전 · 겨울</span>
+          </div>
+          <h3>전기요·탄소매트 5종 비교 (2026)</h3>
+          <p class="pick-summary">2만 7천 원대 한일의료기부터 59W 저전력 일월 워셔블·웜슬립, EMF 인증 곰표한일·신일까지 — 가격·소비전력·월 전기세·세탁·전자파를 한눈에 비교해요.</p>
+          <div class="pick-meta">
+            <div class="price-range">
+              <span class="label">가격대</span>
+              <strong>27,900원 ~ 59,900원</strong>
             </div>
             <span class="cta">비교표 보러 가기 →</span>
           </div>
@@ -1043,6 +1058,14 @@ a.menu-item:active { transform: scale(.99); }
         </span>
         <span class="menu-pill open">OPEN</span>
       </a>
+      <a class="menu-item feature" href="./electric-mat/">
+        <span class="menu-emoji" aria-hidden="true">⚡</span>
+        <span class="menu-text">
+          <span class="menu-name">전기요·탄소매트 5종 비교</span>
+          <span class="menu-desc">계절 가전 · 겨울 · 전기세·워셔블·EMF</span>
+        </span>
+        <span class="menu-pill live">LIVE</span>
+      </a>
     </div>
 
     <div class="menu-group">
@@ -1149,7 +1172,7 @@ a.menu-item:active { transform: scale(.99); }
   const resetBtn = document.getElementById('searchReset');
 
   const normalize = (s) => s.toLowerCase().replace(/\s+/g, ' ').trim();
-  const CHIPS = ['가습기', '난방', '입주 가전', '책상 꿀템'];
+  const CHIPS = ['가습기', '난방', '전기요', '입주 가전', '책상 꿀템'];
   const KIND_LABEL = { open: '열린 비교표', soon: '준비 중' };
 
   const items = Array.from(document.querySelectorAll('[data-search-item]')).map((el) => ({

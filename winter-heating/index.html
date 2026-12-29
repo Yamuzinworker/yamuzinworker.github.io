@@ -1018,6 +1018,8 @@ a.menu-item:active { transform: scale(.99); }
 .menu-pill.open { background: var(--mint-soft, var(--accent-soft)); color: var(--mint, var(--accent)); }
 .menu-pill.now { background: var(--accent-soft); color: var(--accent); }
 .menu-pill.soon { background: var(--card); color: var(--faint); border: 1px solid var(--line); }
+.menu-pill.live { background: var(--good-soft); color: #047857; }
+@media (prefers-color-scheme: dark) { .menu-pill.live { color: var(--good); } }
 .menu-channels { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .menu-channel {
   display: flex;
@@ -1222,6 +1224,14 @@ a.menu-item:active { transform: scale(.99); }
           <span class="menu-desc">계절 살림 · 겨울 · 단열·문풍지·커튼·발난로·멀티탭</span>
         </span>
         <span class="menu-pill now">현재 페이지</span>
+      </a>
+      <a class="menu-item feature" href="../electric-mat/">
+        <span class="menu-emoji" aria-hidden="true">⚡</span>
+        <span class="menu-text">
+          <span class="menu-name">전기요·탄소매트 5종 비교</span>
+          <span class="menu-desc">계절 가전 · 겨울 · 전기세·워셔블·EMF</span>
+        </span>
+        <span class="menu-pill live">LIVE</span>
       </a>
     </div>
 

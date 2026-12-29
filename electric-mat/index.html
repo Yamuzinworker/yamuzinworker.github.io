@@ -1,0 +1,1826 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>야무진픽 · 전기요·탄소매트 5종 비교 (2026)</title>
+<meta name="description" content="2만 7천 원대 가성비 한일의료기부터 EMF 인증 곰표한일·신일, 59W 저전력 일월 워셔블·웜슬립까지 전기요·탄소매트 5종의 가격·소비전력·월 전기세·세탁·전자파를 한눈에 비교합니다.">
+<meta name="theme-color" content="#0F172A" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F4F6FA" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root {
+  --ground: #F4F6FA;
+  --card: #FFFFFF;
+  --fill: #EEF2F7;
+  --text: #0F172A;
+  --quiet: #475569;
+  --faint: #94A3B8;
+  --key: #0F172A;
+  --on-key: #FFFFFF;
+  --accent: #2563EB;
+  --on-accent: #FFFFFF;
+  --accent-soft: #E8F0FE;
+  --good: #10B981;
+  --good-soft: #E6F8F1;
+  --warn: #F59E0B;
+  --warn-strong: #B45309;
+  --warn-soft: #FEF3C7;
+  --line: rgb(15 23 42 / .08);
+  --shadow: 0 4px 18px rgb(15 23 42 / .06);
+  --bar-price: #64748B;
+  --icon-yt-bg: #FEE2E2; --icon-yt-fg: #DC2626;
+  --icon-ig-bg: #FCE7F3; --icon-ig-fg: #DB2777;
+  --icon-th-bg: #E2E8F0; --icon-th-fg: #0F172A;
+  --icon-ti-bg: #FFEDD5; --icon-ti-fg: #EA580C;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #0B1220;
+    --card: #151D2E;
+    --fill: rgb(255 255 255 / .06);
+    --text: #F1F5F9;
+    --quiet: #A8B3C5;
+    --faint: #6B7A90;
+    --key: #F1F5F9;
+    --on-key: #0F172A;
+    --accent: #60A5FA;
+    --on-accent: #0B1220;
+    --accent-soft: rgb(96 165 250 / .14);
+    --good: #34D399;
+    --good-soft: rgb(52 211 153 / .13);
+    --warn: #FBBF24;
+    --warn-strong: #FBBF24;
+    --warn-soft: rgb(251 191 36 / .13);
+    --line: rgb(255 255 255 / .09);
+    --shadow: none;
+    --bar-price: #94A3B8;
+    --icon-yt-bg: rgb(220 38 38 / .20); --icon-yt-fg: #F87171;
+    --icon-ig-bg: rgb(219 39 119 / .20); --icon-ig-fg: #F472B6;
+    --icon-th-bg: rgb(255 255 255 / .10); --icon-th-fg: #E2E8F0;
+    --icon-ti-bg: rgb(234 88 12 / .20); --icon-ti-fg: #FB923C;
+  }
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--ground);
+  color: var(--text);
+  font-family: Pretendard, "Pretendard Variable", system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  font-variant-numeric: tabular-nums;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+}
+.wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 10px 16px calc(36px + env(safe-area-inset-bottom));
+}
+@media (min-width: 720px) {
+  .wrap { padding: 14px 24px 44px; }
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+  margin: 2px 2px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--quiet);
+}
+.breadcrumb a {
+  color: var(--quiet);
+  text-decoration: none;
+  padding: 6px 2px;
+  border-radius: 6px;
+}
+.breadcrumb a:hover { color: var(--accent); }
+.breadcrumb .crumb-sep { color: var(--faint); font-size: 11px; line-height: 1; }
+.breadcrumb [aria-current="page"] { color: var(--text); font-weight: 700; }
+
+.disclosure-banner {
+  background: var(--warn-soft);
+  color: var(--warn-strong);
+  border: 1px solid rgb(245 158 11 / .25);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  padding: 11px 14px;
+  border-radius: 16px;
+  margin-bottom: 14px;
+}
+.hero {
+  background:
+    radial-gradient(circle at 92% 6%, rgb(37 99 235 / .42), transparent 46%),
+    radial-gradient(circle at 8% 100%, rgb(16 185 129 / .18), transparent 42%),
+    linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+  color: #FFFFFF;
+  border-radius: 24px;
+  padding: 24px 20px 22px;
+  margin-bottom: 16px;
+}
+@media (min-width: 720px) {
+  .hero { padding: 32px 30px 28px; }
+}
+.hero-brand {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  color: #F1F5F9;
+  background: rgb(255 255 255 / .11);
+  border: 1px solid rgb(255 255 255 / .16);
+  padding: 5px 11px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: clamp(24px, 5.4vw, 34px);
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+  text-wrap: balance;
+}
+.hero p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: rgb(255 255 255 / .84);
+  max-width: 620px;
+}
+.hero p strong { color: #FFFFFF; }
+.hero-meta {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgb(255 255 255 / .12);
+  font-size: 12px;
+  color: rgb(255 255 255 / .65);
+}
+
+.chips {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 4px 0 12px;
+  scrollbar-width: none;
+}
+.chips::-webkit-scrollbar { display: none; }
+.chip {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--quiet);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: transform 120ms ease-out, background 140ms ease-out, color 140ms ease-out;
+}
+.chip:active { transform: scale(.96); }
+.chip.active {
+  background: var(--key);
+  border-color: var(--key);
+  color: var(--on-key);
+}
+
+.section-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 22px 4px 10px;
+}
+.section-title h2 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.section-title span {
+  font-size: 12.5px;
+  color: var(--quiet);
+  font-weight: 600;
+}
+
+.grid-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+@media (min-width: 720px) {
+  .grid-cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+.pcard {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+.pcard.hidden { display: none; }
+.pcard-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.badge.good {
+  background: var(--good-soft);
+  color: var(--good);
+}
+.pname {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+}
+.pbrand {
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--quiet);
+}
+.price-box {
+  text-align: right;
+  flex: 0 0 auto;
+}
+.price {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.price-note {
+  font-size: 11px;
+  color: var(--quiet);
+}
+
+.bars {
+  background: var(--fill);
+  border-radius: 14px;
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+}
+.bar-row {
+  display: grid;
+  grid-template-columns: 58px 1fr 56px;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+.bar-label { color: var(--quiet); font-weight: 600; }
+.bar-track {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+}
+.bar-fill.price-bar { background: var(--bar-price); }
+.bar-val { text-align: right; font-weight: 700; }
+
+.spec-line {
+  font-size: 13px;
+  color: var(--quiet);
+  line-height: 1.5;
+}
+.pros-cons {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.pc-item strong { font-weight: 700; }
+.pc-item.good strong { color: var(--good); }
+.pc-item.con strong { color: var(--warn-strong); }
+
+.cta-btn {
+  margin-top: auto;
+  width: 100%;
+  min-height: 46px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--key);
+  color: var(--on-key);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 120ms ease-out, opacity 120ms ease-out;
+}
+.cta-btn:active { transform: scale(.98); }
+a.cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-decoration: none;
+  color: var(--on-key);
+}
+a.cta-btn:hover { opacity: .92; }
+.td-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-top: 2px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.td-link:hover { text-decoration: underline; }
+
+.table-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+table {
+  width: 100%;
+  min-width: 940px;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+}
+th, td {
+  text-align: left;
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+th {
+  font-size: 12px;
+  color: var(--quiet);
+  font-weight: 700;
+  white-space: nowrap;
+}
+tr:last-child td { border-bottom: 0; }
+tr.hidden { display: none; }
+
+/* 첫 열(제품명) 고정 · 추천 행 하이라이트 */
+th:first-child, td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  width: 148px;
+  min-width: 148px;
+  max-width: 148px;
+  background: var(--card);
+  border-right: 1px solid var(--line);
+  box-shadow: var(--sticky-shadow);
+}
+.td-name { font-weight: 700; }
+.td-name-in { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.td-name-text { font-weight: 700; line-height: 1.38; letter-spacing: -0.01em; }
+.td-brand { font-size: 11px; font-weight: 600; color: var(--quiet); }
+.rec-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+tr.rec td { background: var(--rec-bg); }
+tr.rec td:first-child {
+  background: var(--rec-bg);
+  box-shadow: inset 3px 0 0 var(--accent), var(--sticky-shadow);
+}
+.table-hint {
+  margin: 0 2px 10px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--quiet);
+}
+
+.pick3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+@media (min-width: 720px) {
+  .pick3 { grid-template-columns: repeat(3, 1fr); }
+}
+.pick-box {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+.pick-box .k { font-size: 12px; color: var(--accent); font-weight: 700; }
+.pick-box .v { font-size: 16px; font-weight: 800; margin: 4px 0 6px; letter-spacing: -0.015em; }
+.pick-box .d { font-size: 13px; color: var(--quiet); line-height: 1.5; }
+
+.faq-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 6px 16px;
+  box-shadow: var(--shadow);
+}
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-item:last-child { border-bottom: 0; }
+.faq-q {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+}
+.faq-a {
+  display: none;
+  padding: 0 0 14px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--quiet);
+}
+.faq-item.open .faq-a { display: block; }
+
+.disclosure {
+  margin-top: 18px;
+  background: var(--fill);
+  border-radius: 16px;
+  padding: 14px 16px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--quiet);
+}
+.disclosure strong { color: var(--text); }
+.action-bar {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+@media (min-width: 600px) {
+  .action-bar { grid-template-columns: 1fr 1fr; }
+}
+.action-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 16px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.action-link.secondary {
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.foot-line {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 12px;
+  margin-top: 16px;
+  padding: 0 4px;
+  font-size: 12px;
+  color: var(--faint);
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(22px + env(safe-area-inset-bottom));
+  transform: translateX(-50%) translateY(16px);
+  background: #0F172A;
+  color: #FFFFFF;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease-out, transform 180ms ease-out;
+  max-width: calc(100vw - 32px);
+  text-align: center;
+  z-index: 99;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* ===== v2: 히어로 직하 퀵 버튼 ===== */
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: -2px 0 18px;
+}
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 48px;
+  padding: 0 16px;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 120ms ease-out, box-shadow 140ms ease-out, border-color 140ms ease-out;
+}
+.hero-btn:active { transform: scale(.97); }
+.hero-btn.primary {
+  flex: 1 1 210px;
+  border: 0;
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: 0 8px 20px rgb(37 99 235 / .28);
+}
+.hero-btn.primary .note { font-size: 11.5px; font-weight: 600; opacity: .82; }
+.hero-btn.ghost {
+  flex: 1 1 140px;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.hero-btn.ghost:hover { border-color: rgb(37 99 235 / .4); }
+
+/* ===== v2: 공통 헤더 · 검색 · 전체 메뉴 드로어 ===== */
+:root {
+  --rec-bg: #E8F0FE;
+  --sticky-shadow: 8px 0 12px -6px rgb(15 23 42 / .16);
+  --panel-shadow: 0 16px 40px rgb(15 23 42 / .16);
+  --flash-ring: rgb(37 99 235 / .55);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --rec-bg: #1B2B47;
+    --sticky-shadow: 8px 0 12px -6px rgb(0 0 0 / .55);
+    --panel-shadow: 0 16px 40px rgb(0 0 0 / .55);
+    --flash-ring: rgb(96 165 250 / .6);
+  }
+}
+[hidden] { display: none !important; }
+html.menu-open, html.menu-open body { overflow: hidden; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pcard { scroll-margin-top: 84px; }
+
+.ch-icon {
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+}
+.ch-icon svg { width: 15px; height: 15px; display: block; }
+.ch-icon.yt { background: var(--icon-yt-bg); color: var(--icon-yt-fg); }
+.ch-icon.ig { background: var(--icon-ig-bg); color: var(--icon-ig-fg); }
+.ch-icon.th { background: var(--icon-th-bg); color: var(--icon-th-fg); }
+.ch-icon.ti { background: var(--icon-ti-bg); color: var(--icon-ti-fg); }
+.ch-icon.li { background: var(--accent-soft); color: var(--accent); }
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  padding-top: env(safe-area-inset-top);
+  background: var(--ground);
+  background: color-mix(in srgb, var(--ground) 86%, transparent);
+  -webkit-backdrop-filter: saturate(1.5) blur(14px);
+  backdrop-filter: saturate(1.5) blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.header-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 8px 16px;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+@media (min-width: 720px) {
+  .header-inner { padding: 8px 24px; }
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  min-width: 0;
+  padding: 2px 4px 2px 0;
+  border-radius: 14px;
+  text-decoration: none;
+  color: var(--text);
+}
+.brand-mark {
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+  line-height: 1;
+  background: linear-gradient(140deg, #2563EB 0%, #1E3A8A 55%, #0F172A 100%);
+  box-shadow: 0 4px 12px rgb(37 99 235 / .30), inset 0 0 0 1px rgb(255 255 255 / .14);
+  transition: transform 120ms ease-out;
+}
+.brand:active .brand-mark { transform: scale(.95); }
+.brand-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.brand-name {
+  font-size: 15.5px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.22;
+  color: var(--text);
+  white-space: nowrap;
+}
+.brand-sub {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--quiet);
+  white-space: nowrap;
+}
+.menu-btn {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--text);
+  box-shadow: var(--shadow);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 120ms ease-out, border-color 140ms ease-out;
+}
+.menu-btn:hover { border-color: rgb(37 99 235 / .35); }
+.menu-btn:active { transform: scale(.97); }
+.menu-glyph { font-size: 17px; line-height: 1; margin-top: -2px; }
+
+.search-area {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 12px 16px 2px;
+}
+@media (min-width: 720px) {
+  .search-area { padding: 14px 24px 2px; }
+}
+.search-wrap { position: relative; z-index: 50; }
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 8px 0 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+  transition: border-color 140ms ease-out, box-shadow 140ms ease-out;
+}
+.search-box:focus-within {
+  border-color: rgb(37 99 235 / .55);
+  box-shadow: 0 0 0 4px rgb(37 99 235 / .12), var(--shadow);
+}
+.search-icon {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+  display: grid;
+  place-items: center;
+  color: var(--faint);
+}
+.search-icon svg { display: block; width: 18px; height: 18px; }
+.search-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 46px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 14.5px;
+  font-weight: 500;
+  outline: none;
+}
+.search-input::placeholder { color: var(--faint); font-weight: 500; }
+.search-input::-webkit-search-cancel-button,
+.search-input::-webkit-search-decoration { -webkit-appearance: none; appearance: none; display: none; }
+.search-clear {
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--fill);
+  color: var(--quiet);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.search-status {
+  margin: 8px 4px 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--quiet);
+}
+.search-panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 70;
+  padding: 8px;
+  max-height: min(56vh, 380px);
+  overflow-y: auto;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--panel-shadow);
+}
+.sp-label {
+  padding: 6px 10px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  color: var(--faint);
+}
+.sp-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 2px 6px 6px; }
+.sp-chip {
+  min-height: 38px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--fill);
+  color: var(--text);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.sp-chip:hover { border-color: rgb(37 99 235 / .4); color: var(--accent); }
+.sp-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.sp-item:hover, .sp-item.active { background: var(--accent-soft); }
+.sp-emoji {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+  background: var(--fill);
+  display: grid;
+  place-items: center;
+  font-size: 15px;
+  line-height: 1;
+}
+.sp-text { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.sp-title { font-size: 13.5px; font-weight: 700; line-height: 1.35; }
+.sp-sub { font-size: 11.5px; color: var(--quiet); line-height: 1.35; }
+.sp-kind {
+  flex: 0 0 auto;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 10.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.sp-kind.soon { background: var(--fill); color: var(--quiet); }
+.sp-empty { padding: 10px 10px 12px; font-size: 13px; line-height: 1.5; color: var(--quiet); }
+
+.search-empty {
+  margin: 4px 0 14px;
+  padding: 26px 18px;
+  text-align: center;
+  background: var(--card);
+  border: 1px dashed var(--line);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
+.se-emoji { margin-bottom: 8px; font-size: 28px; line-height: 1; }
+.se-title { margin: 0 0 6px; font-size: 16px; font-weight: 800; letter-spacing: -0.015em; }
+.se-desc { margin: 0 auto 14px; max-width: 420px; font-size: 13px; line-height: 1.55; color: var(--quiet); }
+.se-btn {
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--fill);
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.flash { animation: cardFlash 1.4s ease-out 1; }
+@keyframes cardFlash {
+  0% { box-shadow: 0 0 0 3px var(--flash-ring); }
+  100% { box-shadow: 0 0 0 12px transparent; }
+}
+
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgb(8 15 30 / .55);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms ease-out;
+}
+.drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+.drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 100;
+  width: min(390px, 91vw);
+  display: flex;
+  flex-direction: column;
+  background: var(--ground);
+  color: var(--text);
+  border-left: 1px solid var(--line);
+  box-shadow: -20px 0 60px rgb(8 15 30 / .32);
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  transform: translateX(104%);
+  visibility: hidden;
+  transition: transform 280ms cubic-bezier(.22,.8,.26,1), visibility 0s linear 280ms;
+}
+.drawer.open {
+  transform: translateX(0);
+  visibility: visible;
+  transition: transform 280ms cubic-bezier(.22,.8,.26,1), visibility 0s;
+}
+.drawer-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 18px 12px 20px;
+  border-bottom: 1px solid var(--line);
+}
+.drawer-eyebrow { margin-bottom: 3px; font-size: 10.5px; font-weight: 800; letter-spacing: .12em; color: var(--accent); }
+.drawer-title { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; }
+.drawer-close {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--text);
+  box-shadow: var(--shadow);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.drawer-close:active { transform: scale(.95); }
+.drawer-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 14px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.menu-home {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 0 14px;
+  border-radius: 16px;
+  background: var(--text);
+  color: var(--ground);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  font-size: 14.5px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.menu-home .mh-arrow { margin-left: auto; font-size: 14px; opacity: .8; }
+.menu-group { display: flex; flex-direction: column; gap: 6px; }
+.menu-group-title { padding: 0 4px 2px; font-size: 11.5px; font-weight: 800; letter-spacing: .04em; color: var(--faint); }
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 140ms ease-out, transform 120ms ease-out;
+}
+a.menu-item:hover { border-color: rgb(37 99 235 / .4); }
+a.menu-item:active { transform: scale(.99); }
+.menu-item.feature { border-color: rgb(37 99 235 / .28); }
+.menu-item.muted { background: var(--fill); border-style: dashed; box-shadow: none; color: var(--quiet); }
+.menu-emoji {
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background: var(--fill);
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  line-height: 1;
+}
+.menu-item.feature .menu-emoji { background: var(--accent-soft); }
+.menu-text { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.menu-name { font-size: 14px; font-weight: 700; line-height: 1.35; letter-spacing: -0.01em; }
+.menu-desc { font-size: 11.5px; line-height: 1.35; color: var(--quiet); }
+.menu-pill { flex: 0 0 auto; padding: 4px 8px; border-radius: 999px; font-size: 10.5px; font-weight: 800; white-space: nowrap; }
+.menu-pill.open { background: var(--mint-soft, var(--accent-soft)); color: var(--mint, var(--accent)); }
+.menu-pill.now { background: var(--accent-soft); color: var(--accent); }
+.menu-pill.soon { background: var(--card); color: var(--faint); border: 1px solid var(--line); }
+.menu-pill.live { background: var(--good-soft); color: #047857; }
+@media (prefers-color-scheme: dark) { .menu-pill.live { color: var(--good); } }
+.menu-channels { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.menu-channel {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 48px;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  text-decoration: none;
+  min-width: 0;
+}
+.menu-channel:active { transform: scale(.98); }
+.menu-channel .ch-icon { width: 30px; height: 30px; border-radius: 9px; }
+.menu-channel .ch-icon svg { width: 15px; height: 15px; }
+.mc-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.mc-name { font-size: 12.5px; font-weight: 700; line-height: 1.3; white-space: nowrap; }
+.mc-sub { font-size: 10.5px; line-height: 1.3; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.drawer-foot { padding: 12px 20px 14px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--faint); }
+
+@media (prefers-reduced-motion: reduce) {
+  .drawer, .drawer-backdrop, .menu-btn, .brand-mark, .hero-btn, .search-box { transition: none !important; }
+  .flash { animation: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../" aria-label="야무진 월급쟁이 · 야무진픽 홈">
+      <span class="brand-mark" aria-hidden="true">💼</span>
+      <span class="brand-text">
+        <span class="brand-name">야무진 월급쟁이</span>
+        <span class="brand-sub">야무진픽 · 스펙·가격 한눈에</span>
+      </span>
+    </a>
+    <button class="menu-btn" type="button" id="menuBtn" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false">
+      <span class="menu-glyph" aria-hidden="true">≡</span> 전체 메뉴
+    </button>
+  </div>
+</header>
+
+<div class="search-area">
+  <div class="search-wrap" role="search">
+    <div class="search-box">
+      <span class="search-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      </span>
+      <input class="search-input" id="siteSearch" type="search" placeholder="전기요, 탄소매트, EMF, 워셔블 검색..." autocomplete="off" enterkeyhint="search"
+        role="combobox" aria-label="전기요·탄소매트 비교 검색" aria-expanded="false" aria-controls="searchPanel" aria-autocomplete="list">
+      <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+    </div>
+    <div class="search-panel" id="searchPanel" role="listbox" aria-label="검색 추천" hidden></div>
+  </div>
+  <p class="search-status" id="searchStatus" role="status" aria-live="polite" hidden></p>
+</div>
+
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="현재 위치">
+    <a href="..">홈</a>
+    <span class="crumb-sep" aria-hidden="true">›</span>
+    <a href="..">야무진픽</a>
+    <span class="crumb-sep" aria-hidden="true">›</span>
+    <span aria-current="page">전기요·탄소매트</span>
+  </nav>
+
+  <div class="disclosure-banner">
+    이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+  </div>
+
+  <section class="hero">
+    <span class="hero-brand">야무진픽 · 전기요·탄소매트 비교</span>
+    <h1>2026 겨울 전기요·탄소매트<br>5종 한눈에 비교</h1>
+    <p>2만 원대 가성비는 <strong>한일의료기 HL-D205(25)·27,900원</strong>, 세탁기 세탁과 저전력은 <strong>일월 워셔블(59W)</strong>, 전자파 인증은 <strong>곰표한일·신일 EMF</strong>가 무난해요.</p>
+    <div class="hero-meta">기준일 2026-12-29 쿠팡 가격 기준(싱글 1인용) · 실제 판매가는 시점·옵션에 따라 변동 · 월 전기세는 소비자원 시험(하루 8시간·30일·1kWh 160원) 기준</div>
+  </section>
+
+  <div class="hero-actions">
+    <a class="hero-btn primary" href="https://link.coupang.com/a/jSf1oJozOS" target="_blank" rel="noopener noreferrer sponsored">한일의료기 쿠팡에서 보기 <span class="note" aria-hidden="true">→</span></a>
+    <a class="hero-btn ghost" href="https://www.youtube.com/@야무진월급쟁이" target="_blank" rel="noopener">쇼츠 보러 가기 <span aria-hidden="true">▶</span></a>
+  </div>
+
+  <nav class="chips" aria-label="상황별 필터">
+    <button class="chip active" data-filter="all">전체 5종</button>
+    <button class="chip" data-filter="budget">2만 원대 가성비</button>
+    <button class="chip" data-filter="washer">세탁기 가능</button>
+    <button class="chip" data-filter="lowwatt">59W 저전력</button>
+    <button class="chip" data-filter="emf">EMF 인증</button>
+    <button class="chip" data-filter="timer">15시간 자동 차단</button>
+  </nav>
+
+  <div class="section-title">
+    <h2>제품별 비교 카드</h2>
+    <span id="countLabel">5개 제품 표시 중</span>
+  </div>
+
+  <div class="search-empty" id="searchEmpty" hidden>
+    <div class="se-emoji" aria-hidden="true">🔎</div>
+    <p class="se-title" id="searchEmptyTitle">조건에 맞는 제품이 없어요</p>
+    <p class="se-desc">검색어를 바꾸거나 필터를 ‘전체’로 되돌려 보세요. 없는 제품이면 다음 비교표에서 만나요.</p>
+    <button class="se-btn" type="button" id="searchReset">검색·필터 초기화</button>
+  </div>
+
+  <section class="grid-cards" id="cardList"></section>
+
+  <section id="tableSection">
+    <div class="section-title">
+      <h2>스펙 한눈에 비교표</h2>
+      <span>좌우로 스크롤 · 첫 열 고정</span>
+    </div>
+    <div class="table-card">
+      <p class="table-hint">표를 좌우로 넘기면 모든 항목을 볼 수 있어요. 첫 열 제품명은 고정돼요. 월 전기세는 하루 8시간·30일·1kWh 160원 기준이고, ‘시험’은 한국소비자원 탄소매트 시험(2025-12) 실측, ‘정격 계산’은 소비전력으로 계산한 상한이에요.</p>
+      <div class="table-scroll" id="tableScroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">제품</th>
+              <th scope="col">기준가(싱글)</th>
+              <th scope="col">사이즈</th>
+              <th scope="col">소비전력</th>
+              <th scope="col">월 전기세</th>
+              <th scope="col">세탁</th>
+              <th scope="col">전자파·EMF</th>
+              <th scope="col">자동 꺼짐</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+      <p class="table-hint" style="margin:12px 2px 0;">
+        <strong>전기요금 누진 안내</strong> — 주택용 저압(2026년 4분기) 1단계 200kWh 이하 120.0원/kWh + 기후환경요금 9원 + 연료비조정요금 5원 = 134원/kWh(부가세·전력기금 포함 약 150원/kWh).
+        201~400kWh는 214.6원/kWh(약 258원), 400kWh 초과는 307.3원/kWh(약 362원)이고, 400kWh를 넘기면 기본요금이 1,600원에서 7,300원으로 올라요.
+      </p>
+    </div>
+  </section>
+
+  <div class="section-title">
+    <h2>상황별로 이렇게 골라요</h2>
+  </div>
+  <section class="pick3">
+    <div class="pick-box">
+      <div class="k">2만 원대 가성비 1위</div>
+      <div class="v">한일의료기 HL-D205(25)</div>
+      <div class="d">27,900원·150W. 35℃까지 12분으로 5종 중 발열이 가장 빠르고 리뷰 8만+로 검증됐어요. 다만 손세탁만 안내돼요.</div>
+    </div>
+    <div class="pick-box">
+      <div class="k">세탁기 돌리고 전기도 아끼려면</div>
+      <div class="v">일월 워셔블 카본 (59W)</div>
+      <div class="d">39,900원. 59W 저전력에 조절기 분리 후 세탁기 세탁 가능. 4만 원 이하 유일한 워셔블이에요.</div>
+    </div>
+    <div class="pick-box">
+      <div class="k">전자파 인증부터 확인하려면</div>
+      <div class="v">곰표한일 MSP-C100GY</div>
+      <div class="d">42,900원에 EMF 인증·105cm 넓은 폭·드럼세탁. 9단 조절과 TC 면혼방 원단은 신일 SEB-H110CP(44,900원)도 좋아요.</div>
+    </div>
+  </section>
+
+  <div class="section-title">
+    <h2>자주 묻는 질문</h2>
+  </div>
+  <section class="faq-card" id="faqList"></section>
+
+  <div class="disclosure">
+    <strong>대가성 문구 안내</strong><br>
+    이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>
+    가격은 시점·옵션에 따라 변동될 수 있으니 쿠팡 상품 페이지에서 최종 확인해 주세요.
+  </div>
+
+  <div class="action-bar">
+    <a class="action-link" href="../">← 야무진픽 홈으로</a>
+    <a class="action-link secondary" href="https://litt.ly/yamuzin" target="_blank" rel="noopener">리틀리 모아보기</a>
+  </div>
+
+  <footer class="foot-line">
+    <span>© 2026 야무진 월급쟁이 · 야무진픽</span>
+    <span>야무진픽 · @yamuzin.worker</span>
+  </footer>
+</main>
+
+<div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true" inert>
+  <div class="drawer-head">
+    <div>
+      <div class="drawer-eyebrow">YAMUZIN PICK</div>
+      <h2 class="drawer-title" id="drawerTitle">전체 메뉴</h2>
+    </div>
+    <button class="drawer-close" id="drawerClose" type="button" aria-label="전체 메뉴 닫기">✕</button>
+  </div>
+  <nav class="drawer-body" aria-label="전체 메뉴">
+    <a class="menu-home" href="../"><span aria-hidden="true">🏠</span> 야무진픽 홈 <span class="mh-arrow" aria-hidden="true">→</span></a>
+
+    <div class="menu-group">
+      <div class="menu-group-title">지금 열린 비교표</div>
+      <a class="menu-item feature" href="../mini-humidifier/">
+        <span class="menu-emoji" aria-hidden="true">💧</span>
+        <span class="menu-text">
+          <span class="menu-name">무선 미니 가습기 5종 비교</span>
+          <span class="menu-desc">계절 가전 · 겨울 · 스펙·가격 한눈에</span>
+        </span>
+        <span class="menu-pill live">LIVE</span>
+      </a>
+      <a class="menu-item feature" href="../winter-heating/">
+        <span class="menu-emoji" aria-hidden="true">🔥</span>
+        <span class="menu-text">
+          <span class="menu-name">겨울 난방비 절약템 5종 비교</span>
+          <span class="menu-desc">계절 살림 · 겨울 · 단열·문풍지·커튼·발난로·멀티탭</span>
+        </span>
+        <span class="menu-pill open">OPEN</span>
+      </a>
+      <a class="menu-item feature" href="./" aria-current="page">
+        <span class="menu-emoji" aria-hidden="true">⚡</span>
+        <span class="menu-text">
+          <span class="menu-name">전기요·탄소매트 5종 비교</span>
+          <span class="menu-desc">계절 가전 · 겨울 · 전기세·워셔블·EMF</span>
+        </span>
+        <span class="menu-pill live">LIVE</span>
+      </a>
+    </div>
+
+    <div class="menu-group">
+      <div class="menu-group-title">준비 중 코너</div>
+      <div class="menu-item muted" aria-disabled="true">
+        <span class="menu-emoji" aria-hidden="true">🏠</span>
+        <span class="menu-text"><span class="menu-name">신혼 첫집 입주 가전</span></span>
+        <span class="menu-pill soon">준비 중</span>
+      </div>
+      <div class="menu-item muted" aria-disabled="true">
+        <span class="menu-emoji" aria-hidden="true">💻</span>
+        <span class="menu-text"><span class="menu-name">직장인 책상 꿀템</span></span>
+        <span class="menu-pill soon">준비 중</span>
+      </div>
+    </div>
+
+    <div class="menu-group">
+      <div class="menu-group-title">채널 모음</div>
+      <div class="menu-channels">
+        <a class="menu-channel" href="https://www.youtube.com/@야무진월급쟁이" target="_blank" rel="noopener">
+          <span class="ch-icon yt" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg></span>
+          <span class="mc-text"><span class="mc-name">유튜브</span><span class="mc-sub">@야무진월급쟁이</span></span>
+        </a>
+        <a class="menu-channel" href="https://www.instagram.com/yamuzin.worker/" target="_blank" rel="noopener">
+          <span class="ch-icon ig" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></span>
+          <span class="mc-text"><span class="mc-name">인스타그램</span><span class="mc-sub">@yamuzin.worker</span></span>
+        </a>
+        <a class="menu-channel" href="https://www.threads.com/@yamuzin.worker" target="_blank" rel="noopener">
+          <span class="ch-icon th" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg></span>
+          <span class="mc-text"><span class="mc-name">스레드</span><span class="mc-sub">@yamuzin.worker</span></span>
+        </a>
+        <a class="menu-channel" href="https://whrkrrlfhr.tistory.com" target="_blank" rel="noopener">
+          <span class="ch-icon ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
+          <span class="mc-text"><span class="mc-name">티스토리</span><span class="mc-sub">조각기록</span></span>
+        </a>
+        <a class="menu-channel" href="https://litt.ly/yamuzin" target="_blank" rel="noopener">
+          <span class="ch-icon li" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span>
+          <span class="mc-text"><span class="mc-name">리틀리</span><span class="mc-sub">모아보기</span></span>
+        </a>
+      </div>
+    </div>
+  </nav>
+  <div class="drawer-foot">© 2026 야무진 월급쟁이 · 야무진픽</div>
+</aside>
+
+<script>
+const PRODUCTS = [
+  {
+    id: 'hanil',
+    tags: ['budget', 'timer'],
+    badges: ['야무진픽 추천', '가성비 1위'],
+    badgeGood: true,
+    name: '한일의료기 탄소열선 고급 전기요 HL-D205(25)',
+    brand: '한일의료기 · 북극곰 · M 100×180cm',
+    price: 27900,
+    priceLabel: '27,900원',
+    priceNote: '정가 79,500원 · 평점 4.5 · 리뷰 8만+',
+    url: 'https://link.coupang.com/a/jSf1oJozOS',
+    size: '100×180cm',
+    watt: 150,
+    wattLabel: '150W',
+    monthLabel: '3,800원 · 취침 1,500원',
+    monthNote: '소비자원 시험 실측(HL-S205, 같은 품명 라인) · 하루 8시간·30일·1kWh 160원',
+    monthShort: '3,800원 · 취침 1,500원 (시험)',
+    spec: '탄소열선 · 다이얼 온도조절 · 과열방지 · 양면 사용',
+    wash: '손세탁 (조절기 분리 · 세탁기·건조기 금지 안내)',
+    washShort: '손세탁',
+    emf: 'EMF 인증 표기 없음 · KC 안전인증 HH071257-25036',
+    emfShort: 'EMF 인증 표기 없음 (KC)',
+    timer: '15시간 후 자동 꺼짐',
+    timerShort: '15시간',
+    pros: '2만 7천 원대 최저가 + 35℃까지 12분으로 5종 중 가장 빠른 발열, 리뷰 8만+ 검증',
+    cons: '손세탁만 안내(세탁기 금지), EMF 인증 표기 없음, 온도 단수는 판매처별 7~9단 표기 혼재',
+    keywords: '전기요 탄소매트 카본매트 전기장판 가성비 2만원대 한일의료기 HL-D205 북극곰 150W 손세탁 15시간 자동 차단 전기세'
+  },
+  {
+    id: 'ilwol-wash',
+    tags: ['washer', 'lowwatt', 'timer'],
+    badges: ['세탁기 가능', '59W 저전력'],
+    badgeGood: true,
+    name: '일월 워셔블 카본 온열 전기매트 IW-KM59S-A',
+    brand: '일월 · 체크그레이 · 싱글 90×180cm',
+    price: 39900,
+    priceLabel: '39,900원',
+    priceNote: '정가 81,000원 · 평점 4.6 · 리뷰 5,000+',
+    url: 'https://link.coupang.com/a/jSf3gdiwMe',
+    size: '90×180cm',
+    watt: 59,
+    wattLabel: '59W',
+    monthLabel: '2,300원 · 취침 800원',
+    monthNote: '소비자원 시험 실측(동일 59W·5단 IW-KM59S-SP10) · 하루 8시간·30일·1kWh 160원',
+    monthShort: '2,300원 · 취침 800원 (시험)',
+    spec: '카본 열선 · 5단(30~50℃) · 과열방지 · 7중 안전장치 · 생활방수',
+    wash: '세탁기 가능 (조절기 분리 후 드럼 울코스·약탈수, 5회 미만 권장)',
+    washShort: '세탁기 (드럼)',
+    emf: '전자파차단(무자계 카본열선) 표기 · EMF 인증 표기 없음 · KC HJ07079-22094K',
+    emfShort: '전자파차단 표기 · EMF 인증 없음',
+    timer: '15시간 후 자동 꺼짐',
+    timerShort: '15시간',
+    pros: '59W 저전력 + 세탁기 세탁 가능, 4만 원 이하 유일한 워셔블. 2년 무상 A/S',
+    cons: '90cm 폭으로 100cm 침대엔 옆이 남고, 소비자원 시험에서 위치별 온도편차 10.5℃로 가장 컸음',
+    keywords: '전기요 탄소매트 카본매트 전기장판 일월 워셔블 59W 세탁기 4만원대 5단 15시간 자동꺼짐 무자계 IW-KM59S'
+  },
+  {
+    id: 'gompyo',
+    tags: ['emf', 'washer'],
+    badges: ['EMF 인증', '105cm 넓은 폭'],
+    badgeGood: false,
+    name: '곰표한일 EMF 카본 탄소매트 MSP-C100GY',
+    brand: '곰표한일전자 · 진그레이 · 싱글 105×180cm',
+    price: 42900,
+    priceLabel: '42,900원',
+    priceNote: '정가 49,900원 · 리뷰 1.4만+ · 색상별 42,900~52,900원',
+    url: 'https://link.coupang.com/a/jSf4WGAIlE',
+    size: '105×180cm',
+    watt: 90,
+    wattLabel: '90W',
+    monthLabel: '3,600원 · 취침 1,500원',
+    monthNote: '소비자원 시험 실측(동일 모델명 MSP-C100GY) · 하루 8시간·30일·1kWh 160원',
+    monthShort: '3,600원 · 취침 1,500원 (시험)',
+    spec: '탄소열선 · 8~9단 다이얼(표기 혼재) · 취침 모드 · 과열방지 · 생활방수 · 미끄럼방지',
+    wash: '드럼세탁 가능 (울코스·세탁망, 5회 미만 권장 · 통돌이·건조기 불가)',
+    washShort: '드럼세탁',
+    emf: 'EMF 전자파차단인증 · KC HH071513-15008J',
+    emfShort: 'EMF 인증',
+    timer: '자동 전원 차단 있음 (꺼짐 시간 표기 미확인)',
+    timerShort: '자동 차단 (시간 미표기)',
+    pros: '5종 중 가장 넓은 105cm 폭, EMF 인증 + 드럼세탁. 12/29 기준 최근 3주 평균보다 14% 싼 역대급 가격',
+    cons: '위치별 온도편차 7.3℃로 큰 편, 꺼짐 시간이 표기돼 있지 않고 온도 단수도 8~9단 표기가 갈림',
+    keywords: '전기요 탄소매트 카본매트 전기장판 곰표한일 MSP-C100GY EMF 인증 90W 드럼세탁 105cm 싱글 4만원대'
+  },
+  {
+    id: 'shinil',
+    tags: ['emf', 'timer'],
+    badges: ['EMF 인증', '9단 온도조절'],
+    badgeGood: false,
+    name: '신일 EMF 전기요 SEB-H110CP',
+    brand: '신일전자 · 혼합색상 · 싱글 100×180cm',
+    price: 44900,
+    priceLabel: '44,900원',
+    priceNote: '평점 4.5 · 리뷰 2,800+ · 12/29 1,000원 인하',
+    url: 'https://link.coupang.com/a/jSf6CAhZMy',
+    size: '100×180cm',
+    watt: 101,
+    wattLabel: '101W',
+    monthLabel: '약 3,900원 (정격 계산 상한)',
+    monthNote: '101W × 하루 8시간 × 30일 = 24.2kWh · 동일 모델 시험값 없음',
+    monthShort: '약 3,900원 (정격 계산)',
+    spec: '면혼방(TC) 원단 · 9단(취침·1~7·고온) 다이얼 · 미끄럼방지 · 전자파 확인 램프',
+    wash: '손세탁 (조절기 분리)',
+    washShort: '손세탁',
+    emf: 'EMF 전자파차단인증 + 전자파 확인 램프',
+    emfShort: 'EMF 인증 + 확인 램프',
+    timer: '15시간 후 자동 꺼짐',
+    timerShort: '15시간',
+    pros: 'EMF 인증 + 전자파 확인 램프, 9단 세밀 조절, TC 면혼방 원단, 15시간 자동 꺼짐',
+    cons: '손세탁만 가능, 동일 모델 실측 전력량이 없어 전기세는 정격 기준 상한값',
+    keywords: '전기요 탄소매트 카본매트 전기장판 신일 SEB-H110CP EMF 인증 101W 9단 15시간 면혼방 손세탁 4만원대'
+  },
+  {
+    id: 'warmsleep',
+    tags: ['washer', 'lowwatt', 'timer'],
+    badges: ['27년형 신제품', '2년 무상 A/S'],
+    badgeGood: false,
+    name: '일월 웜슬립 전자파 안심 탄소매트 IWGML-KM59S-CA',
+    brand: '일월지엠엘 · 올리브그레이 · 싱글 90×180cm',
+    price: 59900,
+    priceLabel: '59,900원',
+    priceNote: '정가 69,900원 · 리뷰 400+',
+    url: 'https://link.coupang.com/a/jSf8vzU56q',
+    size: '90×180cm',
+    watt: 59,
+    wattLabel: '59W',
+    monthLabel: '약 2,300원 (정격 계산 상한)',
+    monthNote: '59W × 하루 8시간 × 30일 = 14.2kWh · 동일 모델 시험값 없음',
+    monthShort: '약 2,300원 (정격 계산)',
+    spec: '카본 열선 · 취침 모드(저온 유지) · 미끄럼방지 · 8종 안전장치 · 2년 무상 A/S',
+    wash: '세탁기 세탁 가능 (조절기 분리 · 세탁망 권장)',
+    washShort: '세탁기',
+    emf: '판매처 “전자파 안심” 문구만 확인 · 측정값·EMF 인증 표기 없음',
+    emfShort: '측정값·인증 표기 없음',
+    timer: '15시간 후 자동 꺼짐',
+    timerShort: '15시간',
+    pros: '27년형 신제품 + 59W 저전력, 취침 모드와 세탁기 세탁, 2년 무상 A/S',
+    cons: '5종 중 가장 비싼 5만 원대, 출시 초기라 리뷰가 적고 전자파 측정값이 공개돼 있지 않음',
+    keywords: '전기요 탄소매트 카본매트 전기장판 일월 웜슬립 IWGML-KM59S-CA 27년형 59W 취침모드 세탁기 15시간 2년 A/S 5만원대'
+  }
+];
+
+const FAQS = [
+  ['전기요 한 달 전기세는 얼마나 나오나요?', '한국소비자원 시험(2025-12, 1인용 탄소매트 10종·하루 8시간·30일·1kWh 160원 가정)에서 최고 온도 기준 월 2,200~4,300원, 취침 설정에서는 그 절반(700~1,500원) 수준이었어요. 이 표의 5종 중 소비자원 실측 3종은 최고 2,300~3,800원·취침 800~1,500원이고, 나머지 2종은 정격 소비전력으로 계산한 상한(약 2,300원·3,900원)이에요.'],
+  ['누진제까지 반영하면 얼마나 더 나오나요?', '주택용 저압(2026년 4분기)은 1단계 200kWh 이하 120.0원/kWh에 기후환경요금 9원·연료비조정요금 5원을 더해 134원/kWh, 부가세·전력기금까지 넣으면 약 150원/kWh예요. 이미 200kWh를 넘겨 쓰는 집은 2단계 214.6원/kWh(세금 포함 약 258원/kWh), 400kWh를 넘기는 달은 3단계 307.3원/kWh(약 362원/kWh)로 붙고 기본요금도 1,600원에서 7,300원으로 올라요. 지난달 고지서 사용량이 400kWh 근처라면 매트 하나로 구간을 넘기지 않는지 확인하세요.'],
+  ['워셔블 전기요, 세탁기에 그냥 넣어도 되나요?', '조절기(컨트롤러)를 먼저 분리하고 세탁망에 넣어 30℃ 이하 미온수로 드럼세탁기 울코스·약한 탈수만 쓰세요. 소비자원 시험 10종 모두 세탁 횟수 5회 미만·통돌이 불가·건조기 금지 같은 제한이 있었어요. 자연 건조 후 열선이 뭉친 곳이 없는지 확인하고, 제품 라벨의 세탁 방법을 우선하세요.'],
+  ['EMF 인증이 있으면 전자파가 없는 건가요?', '아니요. EMF는 한국기계전기전자시험연구원의 민간 인증이고 KC 전기용품 안전인증과는 별도예요. 소비자원 시험에서는 10종 전 제품이 전자파 인체보호기준(총 노출지수 100% 미만)에 적합했어요. 제품명의 “전자파 없는” 문구보다 KC 인증번호와 EMF 인증 표기를 확인하세요.'],
+  ['15시간 자동 꺼짐은 예약 타이머인가요?', '아니에요. 전원을 켠 시점부터 15시간이 지나면 꺼지는 방식이라 원하는 시각에 끄는 예약 타이머가 아니에요. 특정 시각에 끄고 싶다면 콘센트용 타이머를 따로 쓰는 편이 간단해요. 수면 중에는 표면 37℃ 이하로 맞추세요.'],
+  ['2026년 12월 전기매트 리콜 소식이 있던데요?', '국가기술표준원이 2026년 12월 3일 리콜명령한 전기매트는 ㈜한일의료기 JHL102(인증번호 HN07031-19021) 1개 모델이에요. 이 페이지의 5종은 모델명·인증번호가 그 모델과 달라요. 받은 제품 라벨의 모델명과 KC 인증번호를 한 번 더 대조해 보세요.'],
+  ['싱글 사이즈는 어떻게 고르나요?', '90×180cm(일월)은 폭 90~100cm 침대에 딱 맞고, 100×180cm(한일·신일)은 100cm 침대를 덮어요. 105×180cm(곰표한일)가 가장 넓어요. 침대 길이가 200cm라면 180cm 매트는 20cm가 짧아요. 라텍스·메모리폼 위에는 깔지 말고, 얇은 제품(10만 원 미만)은 패드나 담요를 한 장 깔고 쓰는 게 안전해요.']
+];
+
+const cardList = document.getElementById('cardList');
+const tableBody = document.getElementById('tableBody');
+const faqList = document.getElementById('faqList');
+const countLabel = document.getElementById('countLabel');
+const tableSection = document.getElementById('tableSection');
+const input = document.getElementById('siteSearch');
+const clearBtn = document.getElementById('searchClear');
+const panel = document.getElementById('searchPanel');
+const statusEl = document.getElementById('searchStatus');
+const emptyEl = document.getElementById('searchEmpty');
+const emptyTitle = document.getElementById('searchEmptyTitle');
+const resetBtn = document.getElementById('searchReset');
+
+const normalize = (s) => s.toLowerCase().replace(/\s+/g, ' ').trim();
+
+PRODUCTS.forEach((p) => {
+  p._hay = normalize([
+    p.name, p.brand, p.badges.join(' '), p.priceLabel, p.priceNote,
+    p.size, p.wattLabel, p.monthLabel, p.monthShort, p.spec, p.wash, p.emf, p.timer,
+    p.pros, p.cons, p.keywords
+  ].join(' '));
+});
+
+const cardEls = {};
+const rowEls = {};
+
+PRODUCTS.forEach((p) => {
+  const wattPct = Math.min(100, Math.round((p.watt / 150) * 100));
+  const pricePct = Math.min(100, Math.round((p.price / 60000) * 100));
+  const isRec = p.id === 'hanil';
+
+  const el = document.createElement('article');
+  el.className = 'pcard';
+  el.dataset.tags = p.tags.join(' ');
+  el.dataset.id = p.id;
+  el.innerHTML = `
+    <div class="pcard-top">
+      <div>
+        <div class="badge-row">
+          ${p.badges.map((b, i) => `<span class="badge ${p.badgeGood && i === 0 ? 'good' : ''}">${b}</span>`).join('')}
+        </div>
+        <h3 class="pname">${p.name}</h3>
+        <div class="pbrand">${p.brand}</div>
+      </div>
+      <div class="price-box">
+        <div class="price">${p.priceLabel}</div>
+        <div class="price-note">${p.priceNote}</div>
+      </div>
+    </div>
+    <div class="bars">
+      <div class="bar-row">
+        <span class="bar-label">소비전력</span>
+        <div class="bar-track"><div class="bar-fill" style="width:${wattPct}%"></div></div>
+        <span class="bar-val">${p.wattLabel}</span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">가격대</span>
+        <div class="bar-track"><div class="bar-fill price-bar" style="width:${pricePct}%"></div></div>
+        <span class="bar-val">${(Math.round(p.price / 10000 * 10) / 10)}만</span>
+      </div>
+    </div>
+    <div class="spec-line">${p.size} · ${p.spec}</div>
+    <div class="spec-line"><strong>월 전기세</strong> ${p.monthLabel}<br><span style="font-size:12px;color:var(--faint)">${p.monthNote}</span></div>
+    <div class="spec-line"><strong>세탁</strong> ${p.wash}<br><strong>전자파</strong> ${p.emf}<br><strong>자동 꺼짐</strong> ${p.timer}</div>
+    <div class="pros-cons">
+      <div class="pc-item good"><strong>장점</strong> ${p.pros}</div>
+      <div class="pc-item con"><strong>참고</strong> ${p.cons}</div>
+    </div>
+    <a class="cta-btn" href="${p.url}" target="_blank" rel="noopener noreferrer sponsored">쿠팡에서 보기 →</a>
+  `;
+  cardList.appendChild(el);
+  cardEls[p.id] = el;
+
+  const tr = document.createElement('tr');
+  if (isRec) tr.className = 'rec';
+  tr.dataset.id = p.id;
+  tr.innerHTML = `
+    <td class="td-name">
+      <div class="td-name-in">
+        ${isRec ? '<span class="rec-badge">야무진픽</span>' : ''}
+        <span class="td-name-text">${p.name}</span>
+        <span class="td-brand">${p.brand}</span>
+        <a class="td-link" href="${p.url}" target="_blank" rel="noopener noreferrer sponsored">쿠팡 보기 →</a>
+      </div>
+    </td>
+    <td>${p.priceLabel}</td>
+    <td>${p.size}</td>
+    <td>${p.wattLabel}</td>
+    <td>${p.monthShort}</td>
+    <td>${p.washShort}</td>
+    <td>${p.emfShort}</td>
+    <td>${p.timerShort}</td>
+  `;
+  tableBody.appendChild(tr);
+  rowEls[p.id] = tr;
+});
+
+FAQS.forEach(([q, a]) => {
+  const item = document.createElement('div');
+  item.className = 'faq-item';
+  item.innerHTML = `
+    <button class="faq-q" type="button"><span>${q}</span><span>+</span></button>
+    <div class="faq-a">${a}</div>
+  `;
+  item.querySelector('.faq-q').addEventListener('click', () => {
+    const open = item.classList.toggle('open');
+    item.querySelector('.faq-q span:last-child').textContent = open ? '−' : '+';
+  });
+  faqList.appendChild(item);
+});
+
+/* ---------- 전체 메뉴 드로어 ---------- */
+const menuBtn = document.getElementById('menuBtn');
+const drawer = document.getElementById('drawer');
+const backdrop = document.getElementById('drawerBackdrop');
+const drawerClose = document.getElementById('drawerClose');
+let lastFocus = null;
+
+function openMenu() {
+  lastFocus = document.activeElement;
+  drawer.classList.add('open');
+  backdrop.classList.add('open');
+  drawer.removeAttribute('inert');
+  drawer.setAttribute('aria-hidden', 'false');
+  menuBtn.setAttribute('aria-expanded', 'true');
+  document.documentElement.classList.add('menu-open');
+  window.setTimeout(() => drawerClose.focus(), 80);
+}
+function closeMenu() {
+  if (!drawer.classList.contains('open')) return;
+  drawer.classList.remove('open');
+  backdrop.classList.remove('open');
+  drawer.setAttribute('inert', '');
+  drawer.setAttribute('aria-hidden', 'true');
+  menuBtn.setAttribute('aria-expanded', 'false');
+  document.documentElement.classList.remove('menu-open');
+  if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+}
+menuBtn.addEventListener('click', openMenu);
+drawerClose.addEventListener('click', closeMenu);
+backdrop.addEventListener('click', closeMenu);
+drawer.addEventListener('click', (e) => { if (e.target.closest('a')) closeMenu(); });
+document.addEventListener('keydown', (e) => {
+  if (!drawer.classList.contains('open')) return;
+  if (e.key === 'Escape') { e.preventDefault(); closeMenu(); return; }
+  if (e.key === 'Tab') {
+    const focusables = Array.from(drawer.querySelectorAll('a[href], button:not([disabled])'));
+    if (!focusables.length) return;
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    if (e.shiftKey && (document.activeElement === first || document.activeElement === drawer)) {
+      e.preventDefault(); last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault(); first.focus();
+    }
+  }
+});
+
+/* ---------- 필터 칩 + 실시간 검색 ---------- */
+const state = { chip: 'all', query: '' };
+const CHIPS = ['전기요', '탄소매트', '한일의료기', '일월', '곰표한일', '신일', 'EMF', '59W', '세탁기', '2만 원대'];
+let currentList = [];
+let activeIdx = -1;
+
+function getVisible() {
+  const terms = normalize(state.query).split(' ').filter(Boolean);
+  const list = PRODUCTS.filter((p) => {
+    const chipOk = state.chip === 'all' || p.tags.includes(state.chip);
+    return chipOk && terms.every((t) => p._hay.includes(t));
+  });
+  return { terms, list };
+}
+
+function applyFilters(fromChoose) {
+  const { terms, list } = getVisible();
+  currentList = list;
+  const visibleIds = new Set(list.map((p) => p.id));
+  let visible = 0;
+  PRODUCTS.forEach((p) => {
+    const ok = visibleIds.has(p.id);
+    cardEls[p.id].classList.toggle('hidden', !ok);
+    rowEls[p.id].hidden = !ok;
+    if (ok) visible++;
+  });
+  const filtering = terms.length > 0 || state.chip !== 'all';
+  countLabel.textContent = filtering
+    ? `${PRODUCTS.length}개 중 ${visible}개 표시`
+    : `${PRODUCTS.length}개 제품 표시 중`;
+  emptyEl.hidden = visible !== 0;
+  tableSection.hidden = visible === 0;
+  clearBtn.hidden = state.query.length === 0;
+
+  if (terms.length > 0) {
+    statusEl.hidden = false;
+    statusEl.textContent = visible === 0
+      ? `‘${state.query.trim()}’ 검색 결과가 없어요`
+      : `‘${state.query.trim()}’ 검색 결과 ${visible}개`;
+  } else {
+    statusEl.hidden = true;
+    statusEl.textContent = '';
+  }
+
+  if (terms.length === 0) {
+    emptyTitle.textContent = '조건에 맞는 제품이 없어요';
+    if (!fromChoose && document.activeElement === input) renderPanel('chips');
+    return;
+  }
+  if (visible === 0) emptyTitle.textContent = `‘${state.query.trim()}’에 맞는 제품이 없어요`;
+  if (!fromChoose && document.activeElement === input) renderPanel('list');
+}
+
+function renderPanel(mode) {
+  if (mode === 'closed') {
+    panel.hidden = true;
+    input.setAttribute('aria-expanded', 'false');
+    input.removeAttribute('aria-activedescendant');
+    return;
+  }
+  panel.innerHTML = '';
+  activeIdx = -1;
+  input.removeAttribute('aria-activedescendant');
+  if (mode === 'chips') {
+    const label = document.createElement('div');
+    label.className = 'sp-label';
+    label.textContent = '추천 검색어';
+    const wrap = document.createElement('div');
+    wrap.className = 'sp-chips';
+    CHIPS.forEach((chip) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'sp-chip';
+      b.textContent = chip;
+      b.addEventListener('click', () => {
+        input.value = chip;
+        state.query = chip;
+        input.focus();
+        applyFilters();
+      });
+      wrap.appendChild(b);
+    });
+    panel.appendChild(label);
+    panel.appendChild(wrap);
+  } else if (!currentList.length) {
+    const d = document.createElement('div');
+    d.className = 'sp-empty';
+    d.textContent = '‘' + state.query.trim() + '’에 맞는 제품이 없어요. 다른 키워드로 검색해 보세요.';
+    panel.appendChild(d);
+  } else {
+    const label = document.createElement('div');
+    label.className = 'sp-label';
+    label.textContent = '추천 목록 · ' + currentList.length + '개';
+    panel.appendChild(label);
+    currentList.forEach((p, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'sp-item';
+      b.id = 'sug-' + i;
+      b.setAttribute('role', 'option');
+      const emoji = document.createElement('span');
+      emoji.className = 'sp-emoji'; emoji.setAttribute('aria-hidden', 'true'); emoji.textContent = '⚡';
+      const text = document.createElement('span'); text.className = 'sp-text';
+      const title = document.createElement('span'); title.className = 'sp-title'; title.textContent = p.name;
+      const sub = document.createElement('span'); sub.className = 'sp-sub'; sub.textContent = p.brand + ' · ' + p.priceLabel;
+      text.appendChild(title); text.appendChild(sub);
+      const kind = document.createElement('span'); kind.className = 'sp-kind'; kind.textContent = p.badges[0];
+      b.appendChild(emoji); b.appendChild(text); b.appendChild(kind);
+      b.addEventListener('click', () => chooseSuggestion(p));
+      panel.appendChild(b);
+    });
+  }
+  panel.hidden = false;
+  input.setAttribute('aria-expanded', 'true');
+}
+
+function flashCard(id) {
+  const el = cardEls[id];
+  if (!el) return;
+  el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  el.classList.remove('flash');
+  void el.offsetWidth;
+  el.classList.add('flash');
+  window.setTimeout(() => el.classList.remove('flash'), 1500);
+}
+
+function chooseSuggestion(p) {
+  input.value = p.name;
+  state.query = p.name;
+  input.blur();
+  applyFilters(true);
+  panel.hidden = true;
+  input.setAttribute('aria-expanded', 'false');
+  input.removeAttribute('aria-activedescendant');
+  activeIdx = -1;
+  flashCard(p.id);
+}
+
+input.addEventListener('input', () => {
+  state.query = input.value;
+  applyFilters();
+});
+input.addEventListener('focus', () => {
+  if (!panel.hidden) return;
+  if (input.value.trim() === '') renderPanel('chips');
+  else applyFilters();
+});
+input.addEventListener('blur', () => {
+  window.setTimeout(() => {
+    if (document.activeElement !== input && !panel.contains(document.activeElement)) {
+      panel.hidden = true;
+      input.setAttribute('aria-expanded', 'false');
+    }
+  }, 160);
+});
+input.addEventListener('keydown', (e) => {
+  if (e.isComposing) return;
+  const options = Array.from(panel.querySelectorAll('.sp-item'));
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+    if (panel.hidden || !options.length) return;
+    e.preventDefault();
+    activeIdx = e.key === 'ArrowDown'
+      ? (activeIdx + 1) % options.length
+      : (activeIdx - 1 + options.length) % options.length;
+    options.forEach((el, i) => el.classList.toggle('active', i === activeIdx));
+    const cur = options[activeIdx];
+    cur.scrollIntoView({ block: 'nearest' });
+    input.setAttribute('aria-activedescendant', cur.id);
+  } else if (e.key === 'Enter') {
+    e.preventDefault();
+    if (!panel.hidden && options.length) {
+      options[activeIdx >= 0 ? activeIdx : 0].click();
+    } else if (currentList.length) {
+      chooseSuggestion(currentList[0]);
+    }
+  } else if (e.key === 'Escape') {
+    if (!panel.hidden) {
+      e.preventDefault();
+      panel.hidden = true;
+      input.setAttribute('aria-expanded', 'false');
+    } else {
+      input.blur();
+    }
+  }
+});
+clearBtn.addEventListener('click', () => {
+  input.value = '';
+  state.query = '';
+  input.focus();
+  applyFilters();
+});
+resetBtn.addEventListener('click', () => {
+  input.value = '';
+  state.query = '';
+  state.chip = 'all';
+  document.querySelectorAll('.chip').forEach((c) => c.classList.toggle('active', c.dataset.filter === 'all'));
+  applyFilters();
+});
+
+document.querySelectorAll('.chip').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.chip').forEach((c) => c.classList.remove('active'));
+    btn.classList.add('active');
+    state.chip = btn.dataset.filter;
+    applyFilters();
+  });
+});
+
+applyFilters();
+</script>
+</body>
+</html>
