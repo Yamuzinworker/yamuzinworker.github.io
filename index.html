@@ -857,7 +857,7 @@ a.menu-item:active { transform: scale(.99); }
       <span class="search-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
       </span>
-      <input class="search-input" id="siteSearch" type="search" placeholder="가습기, 난방, 전기요, 입주 가전 검색..." autocomplete="off" enterkeyhint="search"
+      <input class="search-input" id="siteSearch" type="search" placeholder="가습기, 난방, 전기요, 공기청정기 검색..." autocomplete="off" enterkeyhint="search"
         role="combobox" aria-label="야무진픽 검색" aria-expanded="false" aria-controls="searchPanel" aria-autocomplete="list">
       <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
     </div>
@@ -889,7 +889,7 @@ a.menu-item:active { transform: scale(.99); }
     <section aria-labelledby="open-title" data-search-section>
       <div class="section-head">
         <h2 id="open-title">지금 열린 비교표</h2>
-        <span class="section-note">3건 운영 중</span>
+        <span class="section-note">4건 운영 중</span>
       </div>
       <div class="pick-grid">
         <a class="pick-card" href="./mini-humidifier/" data-search-item data-kind="open" data-emoji="💧" data-sub="계절 가전 · 겨울 · 무선 미니 가습기 5종 스펙 비교" data-search="가습기 무선 미니 가습기 계절 가전 겨울 책상 사무실 오아 루메나 알리사 홈플래닛 풀라스 UV 살균 500ml 700ml 1만원대 가성비">
@@ -933,6 +933,21 @@ a.menu-item:active { transform: scale(.99); }
             <div class="price-range">
               <span class="label">가격대</span>
               <strong>27,900원 ~ 59,900원</strong>
+            </div>
+            <span class="cta">비교표 보러 가기 →</span>
+          </div>
+        </a>
+        <a class="pick-card" href="./air-purifier/" data-search-item data-kind="open" data-emoji="🌬️" data-sub="계절 가전 · 겨울 · 가성비 공기청정기 5종 스펙 비교" data-search="공기청정기 가성비 공기청정기 미세먼지 필터 샤오미 스마트 공기청정기 4 컴팩트 AC-M18-SC 쿠쿠 인스퓨어 T8700 AC-17T20FWH 위닉스 타워 엣지 AT8E430-MWK 삼성 블루스카이 5500 AP70F06103RTD LG 퓨리케어 360도 Hit AS186HWWA 평수 원룸 거실 27W 37W 25W 60W 41W 1등급 3등급 PM2.5 PM1.0 필터 115,990원 171,590원 364,000원">
+          <div class="pick-top">
+            <span class="badge live">LIVE · 쿠팡 링크 연동</span>
+            <span class="pick-cat">계절 가전 · 겨울</span>
+          </div>
+          <h3>가성비 공기청정기 5종 비교 (2027)</h3>
+          <p class="pick-summary">11만 원대 샤오미 4 컴팩트부터 1등급 쿠쿠·위닉스, 18~19평 거실용 삼성 블루스카이 5500·LG 퓨리케어 360° Hit까지 — 가격·청정면적·필터·3년 총비용을 한눈에 비교해요.</p>
+          <div class="pick-meta">
+            <div class="price-range">
+              <span class="label">가격대</span>
+              <strong>115,990원 ~ 364,000원</strong>
             </div>
             <span class="cta">비교표 보러 가기 →</span>
           </div>
@@ -1066,6 +1081,14 @@ a.menu-item:active { transform: scale(.99); }
         </span>
         <span class="menu-pill live">LIVE</span>
       </a>
+      <a class="menu-item feature" href="./air-purifier/">
+        <span class="menu-emoji" aria-hidden="true">🌬️</span>
+        <span class="menu-text">
+          <span class="menu-name">가성비 공기청정기 5종 비교</span>
+          <span class="menu-desc">계절 가전 · 겨울 · 평수·필터·3년 총비용</span>
+        </span>
+        <span class="menu-pill live">LIVE</span>
+      </a>
     </div>
 
     <div class="menu-group">
@@ -1172,7 +1195,7 @@ a.menu-item:active { transform: scale(.99); }
   const resetBtn = document.getElementById('searchReset');
 
   const normalize = (s) => s.toLowerCase().replace(/\s+/g, ' ').trim();
-  const CHIPS = ['가습기', '난방', '전기요', '입주 가전', '책상 꿀템'];
+  const CHIPS = ['가습기', '난방', '전기요', '공기청정기', '입주 가전', '책상 꿀템'];
   const KIND_LABEL = { open: '열린 비교표', soon: '준비 중' };
 
   const items = Array.from(document.querySelectorAll('[data-search-item]')).map((el) => ({
